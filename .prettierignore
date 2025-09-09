@@ -1,0 +1,32 @@
+# === Build output folders ===
+.next
+out
+build
+dist
+coverage
+
+# === Dependencies ===
+node_modules
+
+# === Environment files ===
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# === Logs ===
+*.log
+
+# === Lock files ===
+package-lock.json
+
+# === Other generated files ===
+.next-env.d.ts
+
+# === Miscellaneous ===
+# Ignore any static export folders
+public/export
+
+# Ignore Vercel specific folder
+.vercel

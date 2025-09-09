@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Run prettier on staged files
+npx pretty-quick --staged
+
+# Run ESLint on staged files
+npm run lint --silent
